@@ -4,6 +4,18 @@ Thanks for improving Discord Management MCP.
 
 Maintainer: [Michael Gasperini](https://mikesoft.it) / [TheStreamCode](https://github.com/TheStreamCode).
 
+## Reporting a bug
+
+Open a GitHub Issue with the server version, Node.js version, MCP client, the tool call involved,
+and the relevant stderr log lines with tokens and guild data removed. Report security
+vulnerabilities privately as described in [`SECURITY.md`](SECURITY.md), not in a public issue.
+
+## Proposing a change
+
+Open an Issue to describe the use case and the expected behavior before starting a large change.
+For documentation or small fixes, open a pull request directly. Keep mutating tools safe by
+default: confirmations, audit reasons, and backup guards are part of the public contract.
+
 ## Local Development
 
 ```bash
